@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TechMosaic | The Technology Around You, Explained</title>
+<meta name="description" content="TechMosaic explains GPS, QR codes, touchscreens, Bluetooth, contactless payment and more in simple words.">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+<!-- Paste your Google tag / AdSense script here -->
+<style>
+:root{--cobalt:#2440c9;--tomato:#e8553a;--mustard:#f4b82e;--jade:#128a6e;--grout:#f1eee9;--ink:#17171f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',Arial,sans-serif;background:var(--grout);color:var(--ink);line-height:1.65}
+h1,h2,h3,.logo{font-family:Syne,Arial,sans-serif;line-height:1.15}
+.w{max-width:1140px;margin:auto;padding:0 16px}
+nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:18px;padding-bottom:18px}
+.logo{font-size:1.5rem;font-weight:800}
+nav a{color:var(--ink);font-weight:600;margin-right:18px}
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.t{padding:28px;border-radius:6px;background:#fff}
+.hero{grid-column:span 3;grid-row:span 2;background:var(--cobalt);color:#fff;display:flex;flex-direction:column;justify-content:end;min-height:420px}
+h1{font-size:clamp(2.3rem,6vw,4.6rem);font-weight:800;margin-bottom:16px}
+.r{background:var(--tomato)}.m{background:var(--mustard)}.j{background:var(--jade);color:#fff}.b{background:var(--cobalt);color:#fff}
+.wide{grid-column:span 2}
+.t h3{font-size:1.4rem;margin-bottom:8px}
+h2{font-size:clamp(1.7rem,3.5vw,2.6rem);margin:56px 0 18px}
+details{background:#fff;border-left:10px solid var(--jade);padding:16px 20px;margin-bottom:10px}
+summary{font-weight:600;cursor:pointer}
+.disc{background:#fff;border:4px solid var(--ink);padding:28px;margin:56px auto}
+.ad{text-align:center;margin:22px auto;padding:0 16px}
+footer{background:var(--ink);color:#fff;text-align:center;padding:36px 20px}
+footer a{color:var(--mustard);margin:0 10px}
+@media(max-width:820px){.mosaic{grid-template-columns:1fr 1fr}.hero,.wide{grid-column:span 2}.hero{min-height:320px}}
+@media(max-width:500px){.mosaic{grid-template-columns:1fr}.hero,.wide{grid-column:auto;grid-row:auto}}
+</style>
+</head>
+<body>
+
+<nav class="w">
+  <div class="logo">▦ TechMosaic</div>
+  <div><a href="#tiles">Everyday tech</a><a href="#habits">Device care</a><a href="#faq">Myths</a></div>
+</nav>
+
+<main>
+<div class="w mosaic">
+  <header class="t hero">
+    <h1>Small pieces of technology, one big picture.</h1>
+    <p>You tap, scan and navigate every day. TechMosaic explains what is happening behind those simple actions.</p>
+  </header>
+  <div class="t m"><h3>Tap</h3><p>Curious how a screen knows where your finger is? Look below.</p></div>
+  <div class="t r"><h3>Scan</h3><p>A square pattern can hold a web address.</p></div>
+</div>
+
+<div class="ad"><!-- Ad slot 1: paste ad code here --></div>
+
+<div class="w">
+<h2 id="tiles">The tiles of daily life</h2>
+<div class="mosaic">
+  <div class="t wide j"><h3>GPS</h3><p>Satellites broadcast their position and time. Your phone compares signals, usually from at least four, to work out where you are. Tall buildings can weaken accuracy.</p></div>
+  <div class="t"><h3>Touchscreen</h3><p>Most phones sense the tiny change in an electric field when your finger touches the glass.</p></div>
+  <div class="t m"><h3>QR code</h3><p>Created in Japan in 1994, it stores data in two directions. Check the address before opening it.</p></div>
+  <div class="t b"><h3>Bluetooth</h3><p>Short-range radio that links earbuds, watches and speakers to your phone.</p></div>
+  <div class="t wide r"><h3>Contactless payment</h3><p>Near-field communication works over a few centimetres. Phone wallets can send a stand-in code in place of your real card number.</p></div>
+  <div class="t"><h3>Noise cancelling</h3><p>Microphones listen to outside sound and headphones play an opposite wave to reduce it.</p></div>
+  <div class="t wide"><h3>Streaming</h3><p>Video arrives in small chunks. A short buffer is stored ahead, and picture quality can adjust to your connection speed.</p></div>
+  <div class="t wide b"><h3>Face and fingerprint unlock</h3><p>The device compares a new scan with a stored mathematical template. Keep a strong PIN as a backup.</p></div>
+</div>
+
+<div class="ad"><!-- Ad slot 2: paste ad code here --></div>
+
+<h2 id="habits">Look after your devices</h2>
+<div class="mosaic">
+  <div class="t m"><h3>Heat</h3><p>Do not leave phones in a hot car or under pillows while charging.</p></div>
+  <div class="t j"><h3>Updates</h3><p>Install them to get fixes and security improvements.</p></div>
+  <div class="t r"><h3>Cables</h3><p>Use undamaged chargers that meet safety standards.</p></div>
+  <div class="t b"><h3>Old gadgets</h3><p>Erase your data and use an authorised e-waste collection point.</p></div>
+</div>
+
+<h2 id="faq">Common myths</h2>
+<details><summary>Does closing every app save battery?</summary><p>Not usually. Phones manage background apps, and reopening them can use more power. Close an app if it misbehaves.</p></details>
+<details><summary>Does GPS need mobile data?</summary><p>The satellite signal does not. Maps may need data unless you downloaded them beforehand.</p></details>
+<details><summary>Do more megapixels always mean better photos?</summary><p>No. Sensor size, lens, lighting and image processing matter too.</p></details>
+
+<div class="ad"><!-- Ad slot 3: paste ad code here --></div>
+
+<div class="disc">
+  <h3>Disclaimer</h3>
+  <p>TechMosaic shares simplified information for general education only. It is not professional or safety advice, and features differ between devices. Follow your manufacturer's official instructions. Technology names and trademarks belong to their owners, with no affiliation or endorsement implied. This page may show third-party ads, including ads from Google, which may use cookies. See our <a href="privacy.html">Privacy Policy</a>.</p>
+</div>
+</div>
+</main>
+
+<footer>
+  <p><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a></p>
+  <p>© 2026 TechMosaic. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
